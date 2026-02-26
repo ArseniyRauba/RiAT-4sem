@@ -1,0 +1,359 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36" version="26.1.0" pages="3">
+  <diagram name="Страница — 1" id="ckv2A27GsLKrgf7pUw3H">
+    <mxGraphModel dx="1195" dy="622" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-2" value="Осуществление записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="360" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-5" value="Просмотр услуг" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="340" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-6" value="Просмотр стоимости" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="470" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-7" value="Получение инф. о записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="340" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-11" value="Выбор даты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="210" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-12" value="Заполнение данных об авто" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="80" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-13" value="Подтверждение записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="80" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-24" value="Просмотр" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="80" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-25" value="Получение инф. о услуге" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="210" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-26" value="Получение инф. о услуге" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="79" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-27" value="Просмотр услуг" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="79" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-28" value="Просмотр стоимости" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="79" y="600" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-29" value="Выбор услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="600" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-30" value="Выбор услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="360" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-31" value="Расчет стоимости" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="360" y="600" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-32" value="Отмена записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="360" y="740" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-33" value="Обратная связь (помощь)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="360" y="810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-34" value="Комментарии" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="360" y="880" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-35" value="Просмотр отзывов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="79" y="670" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-36" value="Подбор услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="360" y="950" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-37" value="Подтверждение записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="360" y="670" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-39" value="Выбор даты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="360" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-40" value="Подтверждение записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="500" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-41" value="Заполнение данных об авто" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="500" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-42" value="Получение инф. о записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="500" y="740" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-43" value="Оплата услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="470" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-44" value="Оплата услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="500" y="600" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-45" value="Заполнение данных для оплаты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="600" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-46" value="Заполнение данных для оплаты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="500" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-47" value="Получение инф. об оплате" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="500" y="670" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-48" value="Способ оплаты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="500" y="810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-49" value="Уведомление о записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="500" y="880" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-50" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="620" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-51" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210" y="380" as="sourcePoint" />
+            <mxPoint x="210" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-52" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="380" as="sourcePoint" />
+            <mxPoint x="350" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nKjNngBEfgGFo-QE2Pox-53" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="490" y="380" as="sourcePoint" />
+            <mxPoint x="490" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RdMgxtvaqRo4Kgi4z3aA-3" value="Расчет стоимости ремонта" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="220" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RdMgxtvaqRo4Kgi4z3aA-4" value="Заполнение данных об авто" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="220" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RdMgxtvaqRo4Kgi4z3aA-5" value="Осуществление записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="220" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="IF5t2jJtIsqmak0fxQXW" name="Страница — 2">
+    <mxGraphModel dx="1434" dy="746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-1" value="Осуществление записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="330" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-2" value="Просмотр" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="51" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-3" value="Подтверждение записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="470" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-4" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="50" y="100" as="sourcePoint" />
+            <mxPoint x="590" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-5" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="30" as="sourcePoint" />
+            <mxPoint x="180" y="669" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-6" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="30" as="sourcePoint" />
+            <mxPoint x="320" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-7" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="460" y="30" as="sourcePoint" />
+            <mxPoint x="461" y="669" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-8" value="Сделать обязательно" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="41" y="99" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-9" value="Хорошо бы сделать" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="409" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-10" value="Можно будет сделать" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="41" y="579" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-11" value="Просмотр услуг" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="51" y="129" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-12" value="Выбор услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="330" y="129" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-13" value="Выбор даты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="330" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-14" value="Подтверждение записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="330" y="270" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-15" value="Отмена записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="330" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-16" value="Заполнение данных для оплаты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="470" y="129" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-17" value="Оплата услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="470" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-18" value="Получение инф. об оплате" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="471" y="270" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-19" value="Получение инф. о записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="471" y="340" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-20" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="51" y="409" as="sourcePoint" />
+            <mxPoint x="591" y="409" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-21" value="Получение инф. о услуге" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="51" y="439" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-22" value="Просмотр стоимости" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="50" y="510" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-23" value="Обратная связь (помощь)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="330" y="439" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-24" value="Подбор услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="330" y="510" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-25" value="Способ оплаты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="470" y="439" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-26" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="50" y="579" as="sourcePoint" />
+            <mxPoint x="590" y="579" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-27" value="Просмотр отзывов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="51" y="609" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-28" value="Комментарии" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="330" y="599" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-29" value="Уведомление о записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="471" y="599" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-30" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="30" as="sourcePoint" />
+            <mxPoint x="320" y="669" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-31" value="Расчет стоимости ремонта" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="191" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-32" value="Заполнение данных об авто" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="191" y="130" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QJ0KI7nuy-5ociR5Y5jJ-33" value="Осуществление записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="191" y="439" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="QJ7gizi-oyoB1IoYDILE" name="Страница — 3">
+    <mxGraphModel dx="1434" dy="-423" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4tn136bLEaIwfAOMm8LA-1" value="Просмотр услуг" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="170" y="1200" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-2" value="Выбор услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1280" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-3" value="Выбор даты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1321" width="230" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-4" value="Подтверждение записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1360" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-5" value="Отмена записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1400" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-6" value="Заполнение данных для оплаты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1440" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-7" value="Оплата услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1480" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-8" value="Получение инф. об оплате" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1520" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-9" value="Получение инф. о записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1560" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-10" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="171" y="1600" as="sourcePoint" />
+            <mxPoint x="401" y="1600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-11" value="Регистрация через e-mail" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1610" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-12" value="Авторизация через email" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1650" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-13" value="Получение инф. о услуге" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1690" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-14" value="Просмотр стоимости" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1730" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-15" value="Обратная связь (помощь)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="172" y="1810" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-16" value="Подбор услуги" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="172" y="1850" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-17" value="Способ оплаты" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="172" y="1890" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-18" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="172" y="1930" as="sourcePoint" />
+            <mxPoint x="402" y="1930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-19" value="Просмотр отзывов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="172" y="1940" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-20" value="Комментарии" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="172" y="1980" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-21" value="Уведомление о записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="172" y="2020" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-22" value="Заполнение данных об авто" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="170" y="1240" width="231" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-23" value="Осуществление записи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="171" y="1770" width="231" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-24" value="ver.1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1200" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-25" value="ver.2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1610" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4tn136bLEaIwfAOMm8LA-26" value="ver.3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1940" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
